@@ -1,4 +1,8 @@
-# fundamentals
+# fundamentals-runtime
+
+> **Заменён приложением [fundamentals](https://daggerok.github.io/fundamentals/)** ([код](https://github.com/daggerok/fundamentals)). Это старый прототип, цифры в нём ненадёжны, он не развивается.
+>
+> **Replaced by [fundamentals](https://daggerok.github.io/fundamentals/)** ([source](https://github.com/daggerok/fundamentals)). This is an old prototype, its numbers are unreliable and it is not developed.
 
 Fundamentals app using SEC free financial data API [article](https://dev.to/m0dus/the-sec-has-a-free-financial-data-api-that-nobody-talks-about-dfi)
 
@@ -6,8 +10,10 @@ Fundamentals app using SEC free financial data API [article](https://dev.to/m0du
 
 ```bash
 bun install -E
-bun stop ; bun kill ; bun ps ; bun start ; bun logs
+bun run start ; bun run ps ; bun run logs
 ```
+
+Остановить / Stop: `bun run stop`
 
 open http://localhost:3000/
 
@@ -73,11 +79,9 @@ bun install -E && bun serve:proxy
 - [GitHub Pages](https://daggerok.github.io/fundamentals-runtime/)
 - [SEC EDGAR API](https://www.sec.gov/edgar/sec-api-documentation)
 
-*Проект находится в активной разработке.*
-
 ---
 
-## Dependency updates (как в csv / fundamentals)
+## Dependency updates
 
 - **CI** job `npm-check-updates` — на каждый push/PR: `bunx npm-check-updates -u` + `bun install` (без коммита).
-- **Ручной апгрейд и push**: Actions → **Dependency Updates** → Run workflow. Обновляет `package.json` / `bun.lock`, коммитит и пушит в выбранную ветку.
+- Workflow **Dependency Updates** выключен: проект не развивается.
