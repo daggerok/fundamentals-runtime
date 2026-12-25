@@ -76,7 +76,6 @@ bun install -E && bun serve:proxy
 
 ## Ссылки
 
-- [GitHub Pages](https://daggerok.github.io/fundamentals-runtime/)
 - [SEC EDGAR API](https://www.sec.gov/edgar/sec-api-documentation)
 
 ---
